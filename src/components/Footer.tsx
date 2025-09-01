@@ -13,10 +13,6 @@ export default function Footer() {
             <p className="text-gray-400 mb-4">
               Master the core concepts of programming with Python - July 17-22, 2025 Sessions
             </p>
-            <div className="flex items-center space-x-2 text-sm text-gray-500">
-              <span>📅</span>
-              <span>July 17-22, 2025</span>
-            </div>
           </div>
           
           <div>

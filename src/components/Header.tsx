@@ -16,10 +16,9 @@ export default function Header() {
             </div>
             <div>
               <span className="text-xl font-bold gradient-text">Python Fundamentals</span>
-              <div className="text-xs text-gray-500">July 17-22, 2025</div>
             </div>
           </div>
-          
+
           <div className="hidden md:flex space-x-8">
             <a href="#programming" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">Start Learning</a>
             <a href="#computer-basics" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">Continue</a>

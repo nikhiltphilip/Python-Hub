@@ -29,13 +29,13 @@ export default function Hero() {
             <br />
             <span className="text-3xl md:text-4xl text-gray-600 font-normal">Fundamentals</span>
           </h1>
-          
+
           <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 mb-8 max-w-2xl mx-auto shadow-lg border border-gray-200">
             <p className="text-xl text-gray-700 mb-4">
               <strong className="text-blue-600">July 17-18, 2025</strong>
             </p>
             <p className="text-lg text-gray-600">
-              Master the core concepts of programming with Python. Learn about software, binary numbers, 
+              Master the core concepts of programming with Python. Learn about software, binary numbers,
               computer architecture, and the fundamental building blocks of programming.
             </p>
           </div>

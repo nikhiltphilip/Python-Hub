@@ -36,8 +36,8 @@ export default function WhatIsProgramming() {
           className="text-center mb-16"
         >
           <div className="flex justify-center mb-6">
-            <div className="bg-gradient-to-r from-purple-600 to-pink-600 p-3 rounded-xl">
-              <Code2 className="h-10 w-10 text-white" />
+            <div className="bg-gradient-to-r from-purple-500 to-pink-500 p-3 rounded-xl shadow-xl">
+              <Code2 className="h-10 w-10 text-white drop-shadow-lg" />
             </div>
           </div>
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
