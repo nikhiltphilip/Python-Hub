@@ -315,23 +315,7 @@ export default function OperatorsAndLogic() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('data-types')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Data Types
-          </button>
-          <button
-            onClick={() => document.getElementById('numbers')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Number Systems →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

@@ -245,23 +245,7 @@ export default function LanguageEvolution() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('os')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Operating Systems
-          </button>
-          <button
-            onClick={() => document.getElementById('why-python')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Why Python? →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

@@ -213,22 +213,7 @@ export default function OperatingSystems() {
       </div>
 
       {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('numbers')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Number Systems
-          </button>
-          <button
-            onClick={() => document.getElementById('languages-evolution')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Language Evolution →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

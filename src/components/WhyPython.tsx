@@ -176,23 +176,7 @@ export default function WhyPython() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('languages-evolution')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Languages
-          </button>
-          <button
-            onClick={() => document.getElementById('programming')?.scrollIntoView({ behavior: 'smooth' })}
-            className="bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
-          >
-            🎉 Complete! Start Over
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

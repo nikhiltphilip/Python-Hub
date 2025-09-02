@@ -173,22 +173,7 @@ export default function ComputerBasics() {
       </div>
 
       {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('programming')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Programming
-          </button>
-          <button
-            onClick={() => document.getElementById('software')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Software →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

@@ -11,7 +11,7 @@ export default function Footer() {
               <span className="text-xl font-bold">Python Fundamentals</span>
             </div>
             <p className="text-gray-400 mb-4">
-              Master the core concepts of programming with Python - July 17-22, 2025 Sessions
+              Master the core concepts of programming with Python
             </p>
           </div>
           
@@ -48,7 +48,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2025 Python Programming Fundamentals | July 17-22, 2025 Learning Sessions
+            © 2025 Python Programming Fundamentals
           </p>
         </div>
       </div>

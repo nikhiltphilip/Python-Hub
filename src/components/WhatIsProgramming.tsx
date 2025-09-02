@@ -138,23 +138,7 @@ export default function WhatIsProgramming() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('programming')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            Review This Section
-          </button>
-          <button
-            onClick={() => document.getElementById('computer-basics')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Computer Basics →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

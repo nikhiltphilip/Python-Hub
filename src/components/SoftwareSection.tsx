@@ -113,22 +113,7 @@ export default function SoftwareSection() {
       </div>
 
       {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('computer-basics')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Computer Basics
-          </button>
-          <button
-            onClick={() => document.getElementById('data-types')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Data Types (Jul 21) →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

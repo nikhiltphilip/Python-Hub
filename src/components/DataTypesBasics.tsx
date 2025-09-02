@@ -283,23 +283,7 @@ export default function DataTypesBasics() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('software')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Software
-          </button>
-          <button
-            onClick={() => document.getElementById('operators-logic')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Operators (Jul 22) →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }

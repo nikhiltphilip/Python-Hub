@@ -20,6 +20,9 @@ import FunctionsBasics from '@/components/FunctionsBasics'
 import ModulesBasics from '@/components/ModulesBasics'
 import FileHandling from '@/components/FileHandling'
 import ErrorHandling from '@/components/ErrorHandling'
+import LambdaBasics from '@/components/LambdaBasics'
+import MySQLBasics from '@/components/MySQLBasics'
+import OOPBasics from '@/components/OOPBasics'
 import Footer from '@/components/Footer'
 
 export default function Home() {
@@ -48,13 +51,18 @@ export default function Home() {
       <SetsBasics />
       <DictionariesBasics />
 
-      {/* August 7-14: Advanced Programming */}
-      <FunctionsBasics />
-      <ModulesBasics />
-      <FileHandling />
-      <ErrorHandling />
+       {/* August 7-14: Advanced Programming */}
+       <FunctionsBasics />
+       <LambdaBasics />
+       <OOPBasics />
+       <ModulesBasics />
+       <FileHandling />
+       <ErrorHandling />
 
-      <Footer />
+       {/* August 14-21: Cloud & Database */}
+       <MySQLBasics />
+
+       <Footer />
     </div>
   )
 }

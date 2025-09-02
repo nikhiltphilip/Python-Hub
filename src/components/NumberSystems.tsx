@@ -180,23 +180,7 @@ export default function NumberSystems() {
         </motion.div>
       </div>
 
-      {/* Navigation */}
-      <div className="mt-12 text-center">
-        <div className="flex justify-center space-x-4">
-          <button
-            onClick={() => document.getElementById('operators-logic')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-secondary"
-          >
-            ← Previous: Operators
-          </button>
-          <button
-            onClick={() => document.getElementById('os')?.scrollIntoView({ behavior: 'smooth' })}
-            className="btn-primary"
-          >
-            Next: Operating Systems →
-          </button>
-        </div>
-      </div>
+
     </section>
   )
 }
